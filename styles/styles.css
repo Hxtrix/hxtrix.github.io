@@ -1,5 +1,6 @@
 body
 {
+    padding-top: 90px;
     background: black;
     background-image:linear-gradient(200deg,#9518ff,#4c008e,#0c0073); /* the really good gradient */
     background-attachment: fixed;
