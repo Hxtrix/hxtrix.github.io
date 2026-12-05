@@ -123,7 +123,6 @@ body::-webkit-scrollbar{display: none;}
 }
 .infocard
 {
-    max-width: 450px;
     text-align: center;
     padding-bottom: 50px;
     padding-left: 10px;
@@ -132,8 +131,9 @@ body::-webkit-scrollbar{display: none;}
     color: #4a008d;
     font-size: 20px;
     line-height: 30px;
-    width: 50%;
-    min-width: 300px;
+    width: 100%;
+    max-width: 450px;
+    min-width: 0px;
     height: auto;
     min-height: 200px;
     border-radius: 30px;
@@ -149,8 +149,8 @@ body::-webkit-scrollbar{display: none;}
     color: #4a008d;
     font-size: 20px;
     line-height: 40px;
-    width: 50%;
-    min-width: 300px;
+    width: 100%;
+    min-width: 0px;
     height: auto;
     min-height: 200px;
     border-radius: 30px;
