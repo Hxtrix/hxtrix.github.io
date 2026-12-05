@@ -44,6 +44,8 @@ body::-webkit-scrollbar{display: none;}
             padding-left: 10px;
             padding-right: 10px;
             border-radius: 20px;
+            -webkit-user-select: none;
+            user-select: none;
  }
 
 .titlebar-button:hover{
@@ -52,17 +54,20 @@ body::-webkit-scrollbar{display: none;}
 .maintitle
 {
 
+    margin-top: 50px;
     font-size: 70px;
     margin: 0px;
     background: linear-gradient( #060019,#380067,#4f008e);
     -webkit-background-clip: text;
     background-clip: text;
     color: transparent;
-    margin-top: 50px;
+    -webkit-user-select: none;
+    user-select: none;
 }
 .maininfotext
 {
     margin: 0px;
+    margin-bottom: 100px;
 }
 
 
@@ -79,9 +84,10 @@ body::-webkit-scrollbar{display: none;}
     width: 220px;
     border-radius: 20px;
     border: none;
-    margin-top: 100px;
     height: 50px;
     transition: all 0.4s;
+    -webkit-user-select: none;
+    user-select: none;
 }
 .show-projects-button:hover
 {
