@@ -1,6 +1,6 @@
 body
 {
-    background-image:linear-gradient(200deg,#9518ff,#4c008e,#0c0073); /* the really good gradient */
+justify-content: center; background-image:linear-gradient(200deg,#9518ff,#4c008e,#0c0073); /* the really good gradient */
     background-attachment: fixed;
     background-size: cover;
     color: black;
