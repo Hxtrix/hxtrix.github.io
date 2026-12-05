@@ -75,7 +75,7 @@
 @media (max-width: 1068px) {
     .projectbox
     {
-        width: 100%;
+        width: 90%;
         min-width: 0px;
         max-width: 250px;
     }
