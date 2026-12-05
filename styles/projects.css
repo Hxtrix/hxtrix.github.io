@@ -75,8 +75,9 @@
 @media (max-width: 1068px) {
     .projectbox
     {
-        width: 60%;
+        width: 100%;
         min-width: 250px;
+        max-width: 300px;
     }
     .projectcontentsbox {
         flex-direction: column !important;
