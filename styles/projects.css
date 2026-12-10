@@ -43,7 +43,7 @@
 }
 .projectimage
 {
-    border-radius: 10px;
+    border-radius: 5px;
     width: 100%;
     height: auto;
 }
@@ -52,7 +52,20 @@
     align-content: center;
     flex: 1;
     height: auto;
+    justify-content: space-around;
+    row-gap: 50px;
+    display: flex;
+    flex-direction: column;
+
 }
+
+.projectinfotextbox
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
 .projectinfotext
 {
     text-align: center;
@@ -62,7 +75,34 @@
     font-family: Arial, Helvetica, sans-serif;
     color:#4a008d;
 }
+.projectbuttonsbox
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 100%;
+    max-height: 100px;
+    padding: 5px;
+    column-gap: 10px;
+}
+.projectbutton
+{
+    display: flex;
+    width: 50px;
+    border-radius: 5px;
+    height: auto;
+    background: #3a006d;
+    padding: 4px 8px ;
+    align-items: center;
+    justify-content: center;
 
+}
+.projectbuttonimg
+{
+    margin: 0px;
+    width: 100%;
+    height: auto;
+}
 .moreinfohlink
 {
     color: rgb(95, 0, 247);
