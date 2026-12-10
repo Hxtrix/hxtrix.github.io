@@ -71,7 +71,7 @@ body::-webkit-scrollbar{display: none;}
 .maininfotext
 {
     margin: 0px;
-    margin-bottom: 100px;
+    margin-bottom: 60px;
 }
 
 
@@ -102,7 +102,6 @@ body::-webkit-scrollbar{display: none;}
 
 .subheadlines
 {
-    margin-top: 20px;
     font-size: 50px;
 }
 .infocardsbox
@@ -119,7 +118,7 @@ body::-webkit-scrollbar{display: none;}
 }
 .seperationline{
     margin-top: 50px;
-    margin-bottom: 50px;
+    margin-bottom: 10px;
     background-color: black;
     width: 100%;
     height: 1px;
@@ -138,7 +137,7 @@ body::-webkit-scrollbar{display: none;}
     max-width: 450px;
     min-width: 0px;
     height: auto;
-    min-height: 200px;
+    min-height: 160px;
     border-radius: 30px;
 
 }
