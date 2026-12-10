@@ -6,7 +6,7 @@
     background-color: black;
     border: none;
     border-radius: 25px;
-    width: 80%;
+    width: 90%;
     padding: 20px;
     margin-bottom: 50px;
 }
@@ -72,12 +72,12 @@
     color:#4a008d;
 }
 
-@media (max-width: 1068px) {
+@media (max-width: 720px) {
     .projectbox
     {
         width: 80%;
         min-width: 0px;
-        max-width: 250px;
+        max-width: 450px;
     }
     .projectcontentsbox {
         flex-direction: column !important;
